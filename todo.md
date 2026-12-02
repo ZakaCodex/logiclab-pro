@@ -1,0 +1,50 @@
+# Project TODO
+
+- [x] Establish a dark electronic-engineering design system with responsive RTL/LTR support and accessible signal labels.
+- [x] Implement a typed circuit-domain model with core gate metadata, nodes, ports, wires, and validation diagnostics.
+- [x] Build a local combinational logic simulation engine for INPUT, SWITCH, OUTPUT, LED, AND, OR, NOT, NAND, NOR, XOR, and XNOR gates.
+- [x] Implement deterministic invalid-circuit checks for floating inputs, invalid port directions, duplicate drivers, missing outputs, and circular dependencies.
+- [x] Build a Boolean tokenizer, parser, AST evaluator, basic simplifier, expression-to-circuit generator, and expression validation UX.
+- [x] Build a truth-table engine with intermediate signal capture, row-to-input application, CSV export, and copy support.
+- [x] Create a real IDE-style circuit canvas with draggable node placement, selectable nodes, valid interactive wires, pan, zoom, fit view, grid snapping, and deletion.
+- [x] Add complete toolbar actions: new, save, save as, open, undo, redo, run, stop, reset, step, copy, paste, zoom, export, and settings.
+- [x] Add keyboard shortcuts, multi-selection behavior, copy/paste with internal connections, and undo/redo history.
+- [x] Add component-library categories and an editable property inspector for I/O and core gates.
+- [x] Implement browser-local project lifecycle: auto-save, save, rename, duplicate, open, import JSON, and export JSON/SVG/image.
+- [x] Add circuit-to-expression, circuit-to-truth-table, circuit statistics, behavioral circuit checking, mismatch reporting, and progressive hints.
+- [x] Add AI Logic Assistant and Homework Solver flows that accept Arabic or English, validate structured specifications, and independently verify generated circuits before loading them.
+- [x] Add reusable examples, quick-start dashboard, onboarding foundation, learning/challenge foundations, and adders as expandable examples.
+- [x] Implement professional responsive side panels, tooltips, accessible controls, and an Arabic/English translation layer.
+- [x] Add and run Vitest coverage for the logic engine, parser, truth tables, circuit validation, and AI-specification verification.
+- [x] Verify desktop and mobile rendering, resolve errors, capture a final preview, and save a release checkpoint.
+- [x] Add a true rename action for saved local projects and persist renamed records in browser storage.
+- [x] Add a dedicated Homework Solver mode that reuses structured logic validation but presents homework-oriented guidance.
+- [x] Add a skippable first-run onboarding tutorial for the core circuit workflow.
+- [x] Add rendered tooltip components for toolbar controls and shortcuts rather than title-only hints.
+- [x] Add direct Vitest coverage for truth-table generation and CSV export behavior.
+- [x] Save and deliver a final release checkpoint after resolving the remaining review gaps.
+- [x] Add an interactive tooltip for the displayed keyboard-shortcut reference.
+- [x] Create the final release checkpoint from the validated project state.
+- [x] Audit all visible LogicLab UI copy and replace remaining English-only interface text with Arabic translations.
+- [x] Apply RTL-aware layout refinements for Arabic navigation, panels, tables, tooltips, and modal workspaces.
+- [x] Test the Arabic interface on desktop and mobile, then save an updated checkpoint.
+- [x] Translate remaining runtime diagnostics, parser errors, validation messages, and project-action feedback for Arabic mode.
+- [x] Add RTL refinements for Arabic truth tables, tooltips, modal workspaces, and project-popover actions.
+- [x] Save a refreshed release checkpoint after the completed Arabic localization review.
+- [x] Add centralized Arabic runtime-message coverage for parser, diagnostic, AI verification, import, and checker error scenarios.
+- [x] Fix AI Logic Assistant output-label validation so Arabic and natural-language output names are normalized safely.
+- [x] Add regression coverage for Arabic/natural-language output labels in the AI assistant request path.
+- [x] Verify the fix in the production build and save an updated checkpoint.
+- [x] Add circuit and truth-table export actions for PNG images and shareable PDF documents.
+- [x] Add visible live signal-motion feedback to active wires and clarify real-time simulation state.
+- [x] Add an inspector control to configure supported gates with a variable number of input ports.
+- [x] Add tests for variable-input gate simulation and validate the new exports and controls before saving a checkpoint.
+- [x] Add testable export-helper coverage and verify edge trimming when a configurable gate has fewer inputs.
+- [x] Re-run the complete validation suite and save a release checkpoint for the export and variable-input update.
+- [x] Enable dragging multiple selected circuit nodes together as a persistent group selection.
+- [x] Disable mouse-wheel zoom on the canvas while preserving explicit zoom controls.
+- [x] Improve continuous canvas panning/dragging behavior and validate the interaction update before checkpointing.
+- [x] Add explicit group-drag persistence handling and regression coverage for all selected node positions.
+- [x] Add explicit canvas navigation controls for pan up/down/left/right and zoom in/out without mouse-wheel interaction.
+- [x] Add horizontal and vertical alignment actions for two or more selected logic gates.
+- [x] Add regression coverage for alignment geometry and verify the navigation controls before saving a checkpoint.
